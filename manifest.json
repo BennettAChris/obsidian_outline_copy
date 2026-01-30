@@ -1,0 +1,10 @@
+{
+  "id": "outline-selection-copier",
+  "name": "Outline Selection Copier",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Copies the entire section for the heading you selected in the Outline pane (based on current cursor position).",
+  "author": "Your Name",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
